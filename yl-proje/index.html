@@ -31,6 +31,10 @@ h1,h2,h3,[style*="--font-heading"]{font-variation-settings:'SOFT' 100,'WONK' 1}
 .kunye dt{margin-bottom:4px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--color-accent-700)}
 .kunye dd{margin:0;font-size:16px}
 .not{margin:0;padding:14px 18px;border-radius:var(--radius-md);background:var(--color-surface);font-size:15px;color:var(--color-neutral-800);max-width:680px}
+.pano-satir{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.pano-satir span{font-size:14.5px;color:var(--color-neutral-700);max-width:520px}
+.btn-pano{border-radius:999px;padding:12px 22px;background:var(--color-accent-700);color:var(--color-bg)}
+.btn-pano:hover{background:var(--color-accent-800)}
 
 .rakamlar{list-style:none;margin:clamp(44px,5vw,72px) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:32px}
 .rakamlar li{display:flex;flex-direction:column;gap:10px}
@@ -106,8 +110,12 @@ details.tablo tbody tr:last-child th,details.tablo tbody tr:last-child td{font-w
       <dl class="kunye">
         <div><dt>Program</dt><dd>Yıldız Teknik Üniversitesi, Bilgi Teknolojileri tezsiz yüksek lisans</dd></div>
         <div><dt>Danışman</dt><dd>Dr. Ziya Cihan Taysi</dd></div>
-        <div><dt>Son güncelleme</dt><dd>2 Kasım 2026</dd></div>
+        <div><dt>Son güncelleme</dt><dd>11 Kasım 2026</dd></div>
       </dl>
+      <p class="pano-satir">
+        <a href="https://metrobus-sikayet.streamlit.app" class="btn btn-pano" target="_blank" rel="noopener">Etkileşimli panoyu aç ↗</a>
+        <span>Streamlit ile yaptığım panoda keşif, temizlik ve pilot örneklemin sayıları var. Pano bir süredir açılmadıysa uyanması bir iki dakika sürebilir.</span>
+      </p>
       <p class="not">Bu sayfa dönem projemin ilerleme sayfası; her adım bitince güncelleniyor. Ana sayfadaki “Metrobüs Sosyal Medya Şikâyet Analizi” kartı ayrı bir iş projesi, yöntemi farklı.</p>
     </div>
 
